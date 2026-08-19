@@ -1,0 +1,1 @@
+This repository contains the work of our capstone project analyzing Urban Heat Island (UHI) effects in different cities . The project was developed after completing the Python Bootcamp, applying skills in data analysis and visualization.This repository belongs to the Group No. 4 with roll numbers: 24110 and 24112.
